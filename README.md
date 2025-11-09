@@ -1,4 +1,5 @@
 🛒 Projeto: Cadastro de Produtos (Spring Boot)
+
 📘 Descrição
 
 Este projeto tem como objetivo criar um sistema de cadastro de produtos utilizando o Spring Boot e o banco de dados H2.
@@ -23,6 +24,7 @@ Além disso, o projeto utiliza conceitos modernos como DTO (Data Transfer Object
 🧰 Postman (para testes da API)
 
 🧱 Estrutura do Projeto
+
 src/main/java/backend/Projeto/produto
 │
 ├── controller   → Controla as requisições HTTP
@@ -41,6 +43,7 @@ src/main/java/backend/Projeto/produto
      └── ProdutoS.java
 
 📄 Funcionalidades
+
 🔹 1. Cadastrar produto
 
 POST /produtos
@@ -73,6 +76,7 @@ DELETE /produtos/{id}
 GET /produtos/total
 
 💡 Conceitos Importantes Aprendidos
+
 🧩 DTO (Data Transfer Object)
 
 O DTO é uma classe usada para transferir dados entre as camadas da aplicação, sem expor diretamente a entidade do banco de dados.
@@ -153,6 +157,7 @@ Acesse a API:
 http://localhost:8080/produtos
 
 🧠 Resumo do Aprendizado
+
 Conceito	       O que faz	Onde                                          foi usado
 Entity	    Representa a tabela no banco	                              ProdutoE.java
 Repository	Conecta o código ao banco de dados                          ProdutoR.java
@@ -162,5 +167,6 @@ DTO	       Retorna dados de forma personalizada	                        ProdutoR
 Stream + mapToDouble + sum	Calcula total de preços de forma funcional	ProdutoS.java
 
 ✨ Autor
+
 Maicon — Desenvolvedor Java em formação
 Projeto criado para estudos de Spring Boot, JPA e boas práticas de arquitetura.
